@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F5F3EF"/>
+  <rect x="0" y="0" width="1200" height="630" fill="url(#grain)" opacity="0.06"/>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#0E0D0B" stroke-width="0.5" opacity="0.08"/>
+    </pattern>
+    <radialGradient id="glow" cx="25%" cy="20%">
+      <stop offset="0%" stop-color="#FE7505" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FE7505" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <text x="80" y="220" font-family="system-ui,sans-serif" font-weight="800" font-size="90" letter-spacing="-4" fill="#0E0D0B">Hameed</text>
+  <text x="80" y="310" font-family="system-ui,sans-serif" font-weight="800" font-size="90" letter-spacing="-4" fill="#FE7505">Bello</text>
+  <text x="80" y="400" font-family="system-ui,sans-serif" font-weight="400" font-size="36" fill="#6B6762">Product Manager &amp; UX Designer</text>
+  <rect x="80" y="460" width="200" height="6" rx="3" fill="#FE7505"/>
+  <text x="80" y="530" font-family="system-ui,sans-serif" font-weight="300" font-size="22" fill="#6B6762">Turning complex product challenges into</text>
+  <text x="80" y="570" font-family="system-ui,sans-serif" font-weight="300" font-size="22" fill="#6B6762">elegant, scalable, human-centered products.</text>
+  <circle cx="1100" cy="315" r="160" fill="#FE7505" opacity="0.08"/>
+  <text x="1100" y="350" font-family="system-ui,sans-serif" font-weight="800" font-size="120" text-anchor="middle" fill="#FE7505" opacity="0.15">HB</text>
+</svg>

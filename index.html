@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Hameed Olamide Bello — Product Manager & UX Designer in Germany. I turn complex product challenges into elegant, scalable, human-centered products." />
+<meta property="og:title" content="Hameed Olamide Bello — Product Manager & UX Designer" />
+<meta property="og:description" content="Premium portfolio for a Product Manager and UX Designer helping teams discover, design, ship, and scale better products." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://hameedbello.vercel.app" />
+<meta property="og:image" content="https://hameedbello.vercel.app/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="en_GB" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Hameed Olamide Bello — Product Manager & UX Designer" />
+<meta name="twitter:description" content="Turning complex product challenges into elegant, scalable, human-centered products." />
+<meta name="twitter:image" content="https://hameedbello.vercel.app/assets/og-image.png" />
+<meta name="theme-color" content="#FE7505" />
+<title>Hameed Olamide Bello — Product Manager & UX Designer</title>
+<link rel="canonical" href="https://hameedbello.vercel.app" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WHN9FGF');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hameed Olamide Bello",
+  "jobTitle": "Product Manager & UX/UI Designer",
+  "url": "https://hameedbello.vercel.app",
+  "sameAs": [
+    "https://www.linkedin.com/in/bholamide/",
+    "https://medium.com/@bholamide"
+  ],
+  "knowsAbout": ["Product Management", "UX Design", "Product Strategy", "AI Solutions", "User Research"]
+}
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --orange: #FE7505;
+    --orange-light: #FF9A45;
+    --orange-dim: rgba(254,117,5,0.10);
+    --orange-border: rgba(254,117,5,0.25);
+    --ink: #0E0D0B;
+    --ink-2: #2A2825;
+    --muted: #6B6762;
+    --faint: #F5F3EF;
+    --faint-2: #EDEBE6;
+    --white: #FFFFFF;
+    --border: rgba(14,13,11,0.10);
+    --border-strong: rgba(14,13,11,0.18);
+    --glass: rgba(255,255,255,0.72);
+    --font-display: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+    --radius: 24px;
+    --radius-sm: 12px;
+    --radius-lg: 36px;
+    --shadow-sm: 0 10px 30px rgba(14,13,11,0.08);
+    --shadow-md: 0 24px 70px rgba(14,13,11,0.12);
+    --shadow-orange: 0 20px 60px rgba(254,117,5,0.22);
+    --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    background:
+      radial-gradient(circle at 10% 5%, rgba(254,117,5,0.12), transparent 30rem),
+      radial-gradient(circle at 90% 10%, rgba(14,13,11,0.08), transparent 26rem),
+      var(--faint);
+    color: var(--ink);
+    line-height: 1.65;
+    font-size: 16px;
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.42;
+    z-index: -1;
+    background-image:
+      linear-gradient(rgba(14,13,11,0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(14,13,11,0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: linear-gradient(to bottom, #000 0%, transparent 80%);
+  }
+
+  ::selection { background: var(--orange); color: var(--white); }
+
+  :focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 8px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+  .nav-cta:focus-visible, .cta-btn-primary:focus-visible { outline-color: var(--white); }
+
+  .cursor, .cursor-ring {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+  }
+  .cursor { width: 9px; height: 9px; border-radius: 50%; background: var(--orange); }
+  .cursor-ring {
+    width: 38px;
+    height: 38px;
+    border: 1.4px solid var(--orange);
+    border-radius: 50%;
+    opacity: 0.52;
+    transition: width .2s ease, height .2s ease, opacity .2s ease, left .08s ease, top .08s ease;
+  }
+
+  a { color: inherit; }
+  img, svg { display: block; }
+
+  section { padding: clamp(4.5rem, 8vw, 8rem) clamp(1.4rem, 5vw, 5rem); }
+  .container { width: min(1180px, 100%); margin: 0 auto; }
+
+  .noise-card {
+    background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(255,255,255,0.58));
+    border: 1px solid rgba(255,255,255,0.55);
+    box-shadow: var(--shadow-sm);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  nav {
+    position: fixed;
+    top: 18px;
+    left: clamp(1rem, 4vw, 3rem);
+    right: clamp(1rem, 4vw, 3rem);
+    z-index: 100;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.55rem 0.65rem 0.55rem 1.05rem;
+    border-radius: 999px;
+    background: rgba(245,243,239,0.78);
+    border: 1px solid rgba(14,13,11,0.08);
+    box-shadow: 0 16px 50px rgba(14,13,11,0.08);
+    backdrop-filter: blur(18px) saturate(1.2);
+    -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+  }
+  nav.scrolled { background: rgba(255,255,255,0.88); box-shadow: 0 18px 60px rgba(14,13,11,0.14); }
+
+  .nav-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: -0.04em;
+    text-decoration: none;
+  }
+  .nav-logo-mark {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--white);
+    box-shadow: inset 0 0 0 2px rgba(255,255,255,0.06);
+  }
+  .nav-logo span span { color: var(--orange); }
+
+  .nav-links { display: flex; align-items: center; list-style: none; gap: 0.25rem; }
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 0 1rem;
+    border-radius: 999px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.86rem;
+    font-weight: 500;
+    transition: background var(--transition), color var(--transition), transform var(--transition);
+  }
+  .nav-links a:hover { color: var(--ink); background: rgba(14,13,11,0.05); transform: translateY(-1px); }
+  .nav-cta { background: var(--orange) !important; color: var(--white) !important; box-shadow: var(--shadow-orange); }
+  .nav-cta:hover { background: var(--ink) !important; }
+
+  .hamburger { display: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border); background: var(--white); cursor: none; }
+  .hamburger span { display: block; width: 18px; height: 1.5px; background: var(--ink); margin: 4px auto; transition: transform var(--transition), opacity var(--transition); }
+  .hamburger.active span:nth-child(1) { transform: translateY(5.5px) rotate(45deg); }
+  .hamburger.active span:nth-child(2) { opacity: 0; }
+  .hamburger.active span:nth-child(3) { transform: translateY(-5.5px) rotate(-45deg); }
+
+  .mobile-panel {
+    display: none;
+    position: fixed;
+    top: 96px;
+    left: clamp(1rem, 4vw, 3rem);
+    right: clamp(1rem, 4vw, 3rem);
+    z-index: 99;
+    padding: 1rem;
+    border-radius: 28px;
+    background: rgba(255,255,255,0.94);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+    backdrop-filter: blur(18px);
+  }
+  .mobile-panel.open { display: block; animation: panelIn .28s ease both; }
+  .mobile-panel a { display: flex; justify-content: space-between; padding: 0.95rem 1rem; border-radius: 18px; text-decoration: none; color: var(--ink); font-weight: 600; }
+  .mobile-panel a:hover { background: var(--orange-dim); color: var(--orange); }
+  @keyframes panelIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+
+  .section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--orange);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 0.9rem;
+  }
+  .section-eyebrow::before { content: ''; width: 28px; height: 2px; border-radius: 999px; background: var(--orange); }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.3rem, 5vw, 4.6rem);
+    line-height: 0.98;
+    letter-spacing: -0.065em;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .section-title .accent, .accent { color: var(--orange); }
+  .section-sub { color: var(--muted); font-weight: 300; line-height: 1.8; }
+
+  #hero {
+    min-height: 100vh;
+    padding-top: clamp(8rem, 12vw, 11rem);
+    padding-bottom: clamp(3rem, 7vw, 6rem);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-orb {
+    position: absolute;
+    width: 46rem;
+    height: 46rem;
+    border-radius: 50%;
+    right: -16rem;
+    top: -14rem;
+    background: radial-gradient(circle, rgba(254,117,5,0.24), rgba(254,117,5,0.04) 48%, transparent 70%);
+    filter: blur(2px);
+    pointer-events: none;
+    animation: breathe 8s ease-in-out infinite;
+  }
+  .hero-inner { display: grid; grid-template-columns: 1.07fr 0.93fr; align-items: center; gap: clamp(2rem, 6vw, 5rem); position: relative; z-index: 1; }
+  .hero-kicker { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.35rem; animation: fadeUp .7s ease both; }
+  .availability { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.42rem 0.8rem; border-radius: 999px; border: 1px solid var(--orange-border); background: rgba(254,117,5,0.08); color: var(--orange); font-size: 0.82rem; font-weight: 700; }
+  .availability .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 7px rgba(254,117,5,0.12); animation: pulse 2s ease infinite; }
+  .role-chip { padding: 0.42rem 0.8rem; border-radius: 999px; background: rgba(255,255,255,0.72); border: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; font-weight: 700; }
+  .hero-headline { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.075em; font-size: clamp(3.7rem, 9.2vw, 8.75rem); line-height: 0.82; color: var(--ink); animation: fadeUp .8s .08s ease both; }
+  .hero-headline .small-line { display: block; font-size: .38em; letter-spacing: -0.045em; line-height: 1.05; margin-top: 0.24em; color: var(--muted); font-weight: 700; }
+  .hero-sub { max-width: 610px; margin-top: 1.5rem; color: var(--muted); font-size: clamp(1rem, 1.7vw, 1.16rem); font-weight: 300; line-height: 1.85; animation: fadeUp .8s .18s ease both; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2rem; animation: fadeUp .8s .28s ease both; }
+  .btn-primary, .btn-secondary, .btn-dark, .btn-ghost {
+    display: inline-flex; align-items: center; gap: 0.65rem; min-height: 52px; padding: 0 1.35rem; border-radius: 999px; text-decoration: none; font-weight: 800; font-size: 0.93rem; transition: transform var(--transition), box-shadow var(--transition), background var(--transition), color var(--transition), border-color var(--transition); cursor: none;
+  }
+  .btn-primary { background: var(--orange); color: var(--white); box-shadow: var(--shadow-orange); }
+  .btn-primary:hover { background: var(--ink); transform: translateY(-3px); box-shadow: 0 18px 55px rgba(14,13,11,0.18); }
+  .btn-secondary { background: rgba(255,255,255,0.72); color: var(--ink); border: 1px solid var(--border); }
+  .btn-secondary:hover { border-color: var(--orange-border); color: var(--orange); transform: translateY(-3px); }
+  .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.85rem; margin-top: 2.4rem; max-width: 650px; animation: fadeUp .8s .38s ease both; }
+  .stat-tile { padding: 1.1rem; border-radius: 22px; background: rgba(255,255,255,0.72); border: 1px solid rgba(255,255,255,0.7); box-shadow: var(--shadow-sm); }
+  .stat-tile strong { font-family: var(--font-display); display: block; font-size: clamp(1.45rem, 3vw, 2.2rem); line-height: 1; letter-spacing: -0.055em; }
+  .stat-tile strong span { color: var(--orange); }
+  .stat-tile small { color: var(--muted); font-size: 0.76rem; display: block; margin-top: 0.35rem; }
+
+  .hero-showcase { position: relative; min-height: 590px; animation: fadeUp .85s .15s ease both; }
+  .portrait-card { position: absolute; inset: 2rem 1rem 2rem 2rem; border-radius: 42px; overflow: hidden; background: linear-gradient(145deg, #15130f, #2f2922 65%, #fe7505); box-shadow: 0 38px 90px rgba(14,13,11,0.2); border: 1px solid rgba(255,255,255,0.18); }
+  .portrait-card::before { content: ''; position: absolute; inset: 1px; border-radius: 41px; background: radial-gradient(circle at 68% 24%, rgba(254,117,5,0.5), transparent 28%), linear-gradient(180deg, rgba(255,255,255,0.08), transparent 45%); }
+  .portrait-initials { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-display); font-size: clamp(7rem, 16vw, 11rem); font-weight: 800; color: rgba(255,255,255,0.12); letter-spacing: -0.12em; }
+  .portrait-name { position: absolute; left: 1.4rem; right: 1.4rem; bottom: 1.4rem; padding: 1rem; border-radius: 26px; color: var(--white); background: rgba(14,13,11,0.5); border: 1px solid rgba(255,255,255,0.12); backdrop-filter: blur(18px); }
+  .portrait-name h3 { font-family: var(--font-display); font-size: 1.35rem; line-height: 1; letter-spacing: -0.05em; }
+  .portrait-name p { margin-top: 0.4rem; color: rgba(255,255,255,0.68); font-size: 0.85rem; }
+  .floating-note { position: absolute; padding: 1rem; border-radius: 22px; background: rgba(255,255,255,0.86); border: 1px solid rgba(255,255,255,0.8); box-shadow: var(--shadow-md); backdrop-filter: blur(18px); }
+  .note-top { top: 1.2rem; left: 0; width: 215px; animation: float 5s ease-in-out infinite; }
+  .note-right { right: 0; top: 44%; width: 190px; animation: float 5.5s 1s ease-in-out infinite; }
+  .note-bottom { left: 0.5rem; bottom: 1.5rem; width: 235px; animation: float 6s .5s ease-in-out infinite; }
+  .floating-note span { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 12px; background: var(--orange-dim); margin-bottom: 0.7rem; }
+  .floating-note strong { font-family: var(--font-display); font-size: 1.45rem; letter-spacing: -0.06em; line-height: 1; display: block; }
+  .floating-note p { color: var(--muted); font-size: 0.78rem; line-height: 1.45; margin-top: 0.35rem; }
+
+  .ticker-wrap { overflow: hidden; background: var(--ink); border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 1.05rem 0; }
+  .ticker-track { display: flex; width: max-content; white-space: nowrap; animation: ticker 30s linear infinite; }
+  .ticker-wrap:hover .ticker-track { animation-play-state: paused; }
+  .ticker-item { display: inline-flex; align-items: center; gap: 1.2rem; padding: 0 1.55rem; color: var(--white); font-family: var(--font-display); font-size: 0.92rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+  .ticker-sep { width: 7px; height: 7px; background: var(--orange); border-radius: 50%; }
+
+  #about { background: var(--white); position: relative; }
+  .about-grid { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+  .about-left { position: relative; }
+  .about-img-frame { position: relative; max-width: 430px; margin-inline: auto; }
+  .about-img-bg { position: absolute; inset: 18px -16px -18px 16px; border-radius: 36px; background: var(--orange); opacity: 0.16; }
+  .about-img { position: relative; aspect-ratio: 4/5; border-radius: 36px; overflow: hidden; background: linear-gradient(145deg, var(--faint-2), #fff); border: 1px solid var(--border); display: grid; place-items: center; box-shadow: var(--shadow-md); }
+  .about-img-placeholder { font-family: var(--font-display); font-size: 6rem; font-weight: 800; letter-spacing: -0.1em; color: var(--orange); opacity: 0.32; }
+  .about-badge { position: absolute; right: -1.2rem; bottom: 2rem; padding: 1rem 1.15rem; border-radius: 24px; background: var(--ink); color: var(--white); box-shadow: var(--shadow-md); }
+  .badge-num { font-family: var(--font-display); font-size: 2rem; line-height: .9; letter-spacing: -0.05em; }
+  .badge-label { font-size: .72rem; color: rgba(255,255,255,0.65); margin-top: 0.4rem; }
+  .about-text { color: var(--muted); font-weight: 300; line-height: 1.85; margin-top: 1.2rem; max-width: 670px; }
+  .about-text strong { color: var(--ink); font-weight: 700; }
+  .about-skills, .about-companies-list { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 1.5rem; }
+  .skill-pill, .company-tag { padding: 0.48rem 0.86rem; border-radius: 999px; background: var(--faint); border: 1px solid var(--border); color: var(--ink-2); font-size: 0.82rem; font-weight: 700; transition: background var(--transition), color var(--transition), transform var(--transition); }
+  .skill-pill:hover, .company-tag:hover { background: var(--orange-dim); color: var(--orange); transform: translateY(-2px); }
+  .about-companies { margin-top: 2rem; }
+  .about-companies-label { color: var(--muted); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+
+  #services { background: var(--faint); }
+  .section-heading-row { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-bottom: 3rem; }
+  .section-heading-row .section-sub { max-width: 405px; }
+  .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+  .service-card { position: relative; min-height: 360px; padding: 1.35rem; border-radius: 30px; overflow: hidden; background: var(--white); border: 1px solid var(--border); box-shadow: var(--shadow-sm); transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition); }
+  .service-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 20% 0%, rgba(254,117,5,0.16), transparent 45%); opacity: 0; transition: opacity var(--transition); }
+  .service-card:hover { transform: translateY(-8px); border-color: var(--orange-border); box-shadow: var(--shadow-md); }
+  .service-card:hover::before { opacity: 1; }
+  .service-num { position: relative; font-family: var(--font-display); font-size: 4.8rem; line-height: .78; font-weight: 800; letter-spacing: -0.08em; color: rgba(14,13,11,0.07); }
+  .service-icon { position: relative; width: 50px; height: 50px; border-radius: 18px; background: var(--orange-dim); border: 1px solid var(--orange-border); display: grid; place-items: center; margin: 1.4rem 0; color: var(--orange); }
+  .service-icon svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .service-card h3 { position: relative; font-family: var(--font-display); font-size: 1.22rem; letter-spacing: -0.035em; line-height: 1.15; margin-bottom: 0.7rem; }
+  .service-card p { position: relative; color: var(--muted); font-weight: 300; line-height: 1.72; font-size: 0.9rem; }
+  .service-items { position: relative; display: grid; gap: 0.4rem; margin-top: 1rem; }
+  .service-item { color: var(--muted); font-size: 0.78rem; display: flex; gap: 0.45rem; align-items: center; }
+  .service-item::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--orange); flex: none; }
+
+  #work { background: var(--ink); color: var(--white); position: relative; overflow: hidden; }
+  #work::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 15% 15%, rgba(254,117,5,0.18), transparent 26rem), radial-gradient(circle at 90% 35%, rgba(255,255,255,0.06), transparent 30rem); pointer-events: none; }
+  #work .container { position: relative; z-index: 1; }
+  #work .section-title { color: var(--white); }
+  #work .section-sub { color: rgba(255,255,255,0.56); }
+  #work .section-eyebrow { color: var(--orange-light); }
+  #work .section-eyebrow::before { background: var(--orange-light); }
+  .work-link-all { flex: none; color: var(--white); text-decoration: none; border: 1px solid rgba(255,255,255,0.16); border-radius: 999px; padding: 0.8rem 1.15rem; font-weight: 800; transition: background var(--transition), transform var(--transition); }
+  .work-link-all:hover { background: var(--orange); transform: translateY(-2px); }
+  .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+  .work-card { position: relative; min-height: 430px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; padding: 1.1rem; border-radius: 32px; background: linear-gradient(180deg, rgba(255,255,255,0.09), rgba(255,255,255,0.045)); border: 1px solid rgba(255,255,255,0.11); text-decoration: none; color: inherit; transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition); }
+  .work-card:hover { transform: translateY(-8px); border-color: rgba(254,117,5,0.45); box-shadow: 0 25px 80px rgba(0,0,0,0.38); }
+  .work-card-featured { grid-column: span 2; }
+  .work-card-featured .work-card-thumb { min-height: 250px; }
+  .work-card-thumb { position: relative; min-height: 210px; border-radius: 25px; display: grid; place-items: center; background: radial-gradient(circle at 25% 20%, rgba(254,117,5,0.28), transparent 35%), linear-gradient(145deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02)); overflow: hidden; }
+  .work-card-thumb-text { font-family: var(--font-display); font-size: clamp(4rem, 10vw, 8rem); font-weight: 800; letter-spacing: -0.12em; color: rgba(255,255,255,0.08); transition: transform var(--transition), color var(--transition); }
+  .work-card:hover .work-card-thumb-text { transform: scale(1.08); color: rgba(254,117,5,0.2); }
+  .work-emoji { position: absolute; font-size: 3rem; filter: drop-shadow(0 18px 25px rgba(0,0,0,.25)); transition: transform var(--transition); }
+  .work-card:hover .work-emoji { transform: scale(1.12) rotate(-5deg); }
+  .work-card-body { padding: 1.15rem 0.25rem 0.1rem; }
+  .work-tag { color: var(--orange-light); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.55rem; }
+  .work-card h3 { font-family: var(--font-display); font-size: clamp(1.15rem, 2vw, 1.65rem); letter-spacing: -0.05em; line-height: 1.08; margin-bottom: 0.65rem; }
+  .work-card p { color: rgba(255,255,255,0.58); font-size: 0.9rem; font-weight: 300; line-height: 1.68; }
+  .work-card-metric { display: inline-flex; margin-top: 0.95rem; padding: 0.38rem 0.7rem; border-radius: 999px; color: var(--orange-light); background: rgba(254,117,5,0.13); border: 1px solid rgba(254,117,5,0.22); font-size: 0.74rem; font-weight: 800; }
+  .work-card-arrow { position: absolute; top: 1.35rem; right: 1.35rem; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,0.10); transition: transform var(--transition), background var(--transition); z-index: 2; }
+  .work-card-arrow svg { width: 16px; height: 16px; stroke: rgba(255,255,255,0.7); fill: none; stroke-width: 2.4; }
+  .work-card:hover .work-card-arrow { transform: rotate(45deg); background: var(--orange); }
+
+  #process { background: var(--faint); }
+  .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
+  .process-step { position: relative; min-height: 310px; padding: 1.25rem; border-radius: 30px; background: rgba(255,255,255,0.8); border: 1px solid rgba(255,255,255,0.72); box-shadow: var(--shadow-sm); overflow: hidden; transition: transform var(--transition), box-shadow var(--transition); }
+  .process-step::after { content: ''; position: absolute; width: 9rem; height: 9rem; right: -4.5rem; top: -4.5rem; border-radius: 50%; background: var(--orange-dim); transition: transform var(--transition); }
+  .process-step:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+  .process-step:hover::after { transform: scale(1.35); }
+  .process-num { position: relative; z-index: 1; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 17px; background: var(--ink); color: var(--white); font-family: var(--font-display); font-weight: 800; margin-bottom: 4.5rem; }
+  .process-step h4 { position: relative; z-index: 1; font-family: var(--font-display); font-size: 1.22rem; letter-spacing: -0.04em; margin-bottom: 0.7rem; }
+  .process-step p { position: relative; z-index: 1; color: var(--muted); font-weight: 300; line-height: 1.7; font-size: 0.91rem; }
+
+  #testimonial { background: var(--white); }
+  .proof-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 1.1rem; margin-top: 3rem; align-items: stretch; }
+  .proof-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+  .proof-stat { padding: 1.25rem; border-radius: 28px; background: var(--faint); border: 1px solid var(--border); }
+  .proof-stat strong { font-family: var(--font-display); display: block; font-size: 2.1rem; letter-spacing: -0.06em; line-height: 1; }
+  .proof-stat span { color: var(--muted); font-size: 0.84rem; }
+  .testimonial-card { padding: clamp(1.5rem, 4vw, 3rem); border-radius: 34px; background: var(--ink); color: var(--white); position: relative; overflow: hidden; box-shadow: var(--shadow-md); }
+  .testimonial-card::before { content: '“'; position: absolute; right: 2rem; top: 1.3rem; font-family: var(--font-display); font-size: 12rem; line-height: .8; color: rgba(254,117,5,0.18); }
+  .testimonial-quote { position: relative; z-index: 1; font-family: var(--font-display); font-size: clamp(1.7rem, 3.6vw, 3.25rem); line-height: 1.06; letter-spacing: -0.055em; font-weight: 800; max-width: 760px; }
+  .testimonial-author { display: flex; align-items: center; gap: 0.8rem; margin-top: 2rem; position: relative; z-index: 1; }
+  .author-avatar { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--orange); color: var(--white); font-family: var(--font-display); font-weight: 800; }
+  .author-name { font-weight: 800; }
+  .author-role { color: rgba(255,255,255,0.56); font-size: 0.84rem; }
+
+  #cta { position: relative; overflow: hidden; background: var(--orange); color: var(--white); text-align: center; }
+  #cta::before, #cta::after { content: ''; position: absolute; border-radius: 50%; background: rgba(255,255,255,0.12); }
+  #cta::before { width: 34rem; height: 34rem; top: -18rem; left: -12rem; }
+  #cta::after { width: 24rem; height: 24rem; right: -10rem; bottom: -12rem; }
+  #cta .container { position: relative; z-index: 1; }
+  #cta .section-eyebrow { color: rgba(255,255,255,0.74); justify-content: center; }
+  #cta .section-eyebrow::before { background: rgba(255,255,255,0.54); }
+  #cta .section-title { color: var(--white); max-width: 900px; margin: 0 auto; }
+  #cta p { max-width: 640px; margin: 1.2rem auto 0; color: rgba(255,255,255,0.78); font-size: 1.08rem; font-weight: 300; }
+  .cta-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.9rem; margin-top: 2.2rem; }
+  .cta-btn-primary, .cta-btn-ghost { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 54px; padding: 0 1.35rem; border-radius: 999px; text-decoration: none; font-weight: 800; transition: transform var(--transition), background var(--transition), color var(--transition), border-color var(--transition); }
+  .cta-btn-primary { background: var(--white); color: var(--orange); }
+  .cta-btn-primary:hover { background: var(--ink); color: var(--white); transform: translateY(-3px); }
+  .cta-btn-ghost { border: 1px solid rgba(255,255,255,0.38); color: var(--white); }
+  .cta-btn-ghost:hover { background: rgba(255,255,255,0.12); border-color: var(--white); transform: translateY(-3px); }
+
+  footer { display: flex; justify-content: space-between; align-items: center; gap: 1.4rem; flex-wrap: wrap; background: var(--ink); color: var(--white); padding: 2.2rem clamp(1.4rem, 5vw, 5rem); }
+  .footer-logo { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.04em; text-decoration: none; }
+  .footer-logo span { color: var(--orange); }
+  .footer-copy { color: rgba(255,255,255,0.35); font-size: 0.84rem; }
+  .footer-links { display: flex; gap: 1rem; list-style: none; }
+  .footer-links a { color: rgba(255,255,255,0.52); text-decoration: none; font-size: 0.84rem; font-weight: 700; }
+  .footer-links a:hover { color: var(--orange-light); }
+
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.75s ease, transform 0.75s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: .08s; }
+  .reveal-delay-2 { transition-delay: .16s; }
+  .reveal-delay-3 { transition-delay: .24s; }
+  .reveal-delay-4 { transition-delay: .32s; }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .55; transform: scale(.78); } }
+  @keyframes breathe { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.08); opacity: .72; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+  }
+
+  @media (max-width: 1080px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero-inner, .about-grid, .proof-grid { grid-template-columns: 1fr; }
+    .hero-showcase { min-height: 500px; max-width: 620px; width: 100%; margin: 0 auto; }
+    .work-grid { grid-template-columns: repeat(2, 1fr); }
+    .work-card-featured { grid-column: span 2; }
+    .process-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 860px) {
+    body { cursor: auto; }
+    .cursor, .cursor-ring { display: none; }
+    nav { top: 12px; height: 64px; }
+    .nav-links { display: none; }
+    .hamburger { display: block; }
+    .section-heading-row { display: block; }
+    .section-heading-row .section-sub { margin-top: 1rem; }
+    .hero-stats { grid-template-columns: 1fr; }
+    .work-grid, .services-grid, .process-grid, .proof-stats { grid-template-columns: 1fr; }
+    .work-card-featured { grid-column: span 1; }
+    .work-card { min-height: 390px; }
+    .about-badge { right: 0.8rem; }
+  }
+
+  @media (max-width: 560px) {
+    section { padding-left: 1rem; padding-right: 1rem; }
+    .hero-headline { font-size: clamp(3.1rem, 20vw, 4.65rem); }
+    .hero-kicker { flex-wrap: wrap; }
+    .hero-showcase { min-height: 420px; }
+    .portrait-card { inset: 1.2rem 0 1.2rem 0; border-radius: 34px; }
+    .note-top { width: 180px; left: -0.2rem; }
+    .note-right { width: 160px; top: 38%; }
+    .note-bottom { display: none; }
+    .floating-note strong { font-size: 1.2rem; }
+    .cta-actions { align-items: stretch; flex-direction: column; }
+    .cta-btn-primary, .cta-btn-ghost, .btn-primary, .btn-secondary { justify-content: center; width: 100%; }
+    footer { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WHN9FGF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav id="navbar" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo" aria-label="Go to homepage"><span class="nav-logo-mark">H<span>.</span></span><span>Hameed Bello</span></a>
+  <ul class="nav-links" aria-label="Navigation links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#work">Projects</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#testimonial">Proof</a></li>
+    <li><a href="https://calendly.com/midobanks/30min" class="nav-cta" data-gtm-event="click_book_call">Book a Call →</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" id="hamburgerBtn"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-panel" id="mobileMenu" aria-hidden="true">
+  <a href="#about">About <span>01</span></a>
+  <a href="#services">Services <span>02</span></a>
+  <a href="#work">Projects <span>03</span></a>
+  <a href="#process">Process <span>04</span></a>
+  <a href="#testimonial">Proof <span>05</span></a>
+  <a href="https://calendly.com/midobanks/30min" data-gtm-event="click_book_call">Book a Call <span>↗</span></a>
+</div>
+
+<section id="hero">
+  <div class="hero-orb"></div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-kicker">
+        <span class="availability"><span class="dot"></span> Available for new projects</span>
+        <span class="role-chip">Product Manager · UX Designer</span>
+      </div>
+      <h1 class="hero-headline">Hameed<br><span class="accent">Bello</span><span class="small-line">PM who turns friction into shipped products.</span></h1>
+      <p class="hero-sub">I help early-stage startups and product teams discover the right problems, design elegant experiences, and ship scalable solutions — blending product strategy, UX research, AI thinking, and operational execution.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn-primary" data-gtm-event="click_see_work">See Selected Work <svg width="15" height="15" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h8M7 3l4 4-4 4"/></svg></a>
+        <a href="https://drive.google.com/file/d/1nJXk9WE9j_W-d_xxYiXaAJzE_zGIE2DK/view" class="btn-secondary" data-gtm-event="click_cv">View CV <svg width="15" height="15" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v7M4 6l3 3 3-3"/><path d="M3 11h8"/></svg></a>
+      </div>
+      <div class="hero-stats" aria-label="Professional highlights">
+        <div class="stat-tile"><strong>3<span>+</span></strong><small>Years building product and UX experiences</small></div>
+        <div class="stat-tile"><strong>10<span>+</span></strong><small>Products and case studies shipped</small></div>
+        <div class="stat-tile"><strong>82<span>%</span></strong><small>Adoption rate achieved at Conxai</small></div>
+      </div>
+    </div>
+
+    <div class="hero-showcase" aria-hidden="true">
+      <div class="portrait-card">
+        <div class="portrait-initials">HB</div>
+        <div class="portrait-name">
+          <h3>Hameed Olamide Bello</h3>
+          <p>Germany-based product builder for ambitious teams.</p>
+        </div>
+      </div>
+      <div class="floating-note note-top"><span aria-hidden="true">⚡</span><strong>60%</strong><p>Error reduction on Amazon shopfloor workflows.</p></div>
+      <div class="floating-note note-right"><span aria-hidden="true">🎯</span><strong>AI + UX</strong><p>Research-backed product strategy and usable AI solutions.</p></div>
+      <div class="floating-note note-bottom"><span aria-hidden="true">🚀</span><strong>Early-stage</strong><p>From discovery to launch, roadmap to measurable impact.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item">Product Strategy <span class="ticker-sep"></span></span>
+    <span class="ticker-item">UX Research <span class="ticker-sep"></span></span>
+    <span class="ticker-item">AI Solutions <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Agile Delivery <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Data-Driven PM <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Stakeholder Management <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Roadmapping <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Figma & Webflow <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Process Optimization <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Product Strategy <span class="ticker-sep"></span></span>
+    <span class="ticker-item">UX Research <span class="ticker-sep"></span></span>
+    <span class="ticker-item">AI Solutions <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Agile Delivery <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Data-Driven PM <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Stakeholder Management <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Roadmapping <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Figma & Webflow <span class="ticker-sep"></span></span>
+    <span class="ticker-item">Process Optimization <span class="ticker-sep"></span></span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-left reveal">
+      <div class="about-img-frame">
+        <div class="about-img-bg"></div>
+        <div class="about-img" role="img" aria-label="Hameed Olamide Bello profile photo"><span class="about-img-placeholder">HB</span></div>
+        <div class="about-badge"><div class="badge-num">3+</div><div class="badge-label">Years building<br>great products</div></div>
+      </div>
+    </div>
+    <div class="about-right reveal reveal-delay-2">
+      <div class="section-eyebrow">About Me</div>
+      <h2 class="section-title">A product mind with a designer’s eye and an operator’s discipline.</h2>
+      <p class="about-text">I'm a <strong>Product Manager with over 3 years of UX/UI design experience</strong>, based in Germany. I have hands-on experience building products with no-code tools, designing AI-powered solutions, and optimizing processes that remove friction for users and teams.</p>
+      <p class="about-text">I love working with early-stage startups and cross-functional teams that need clarity, momentum, and measurable product outcomes. I see problems, structure them, and turn them into products people can understand, use, and trust.</p>
+      <div class="about-skills">
+        <span class="skill-pill">Product Roadmapping</span><span class="skill-pill">Figma</span><span class="skill-pill">Webflow</span><span class="skill-pill">User Research</span><span class="skill-pill">Agile / Scrum</span><span class="skill-pill">A/B Testing</span><span class="skill-pill">Miro</span><span class="skill-pill">Data Analysis</span><span class="skill-pill">AI Solutions</span><span class="skill-pill">Kanban</span>
+      </div>
+      <div class="about-companies">
+        <div class="about-companies-label">Worked with</div>
+        <div class="about-companies-list"><span class="company-tag">Conxai Technologies</span><span class="company-tag">Crust Africa</span><span class="company-tag">Acowale</span><span class="company-tag">Dev &amp; Design HQ</span><span class="company-tag">Amazon GmbH</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-heading-row reveal">
+      <div><div class="section-eyebrow">Services</div><h2 class="section-title">Premium product support for teams that need momentum.</h2></div>
+      <p class="section-sub">From strategy to interface design, I bring structure, user insight, and delivery discipline into product work.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal reveal-delay-1"><div class="service-num">01</div><div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div><h3>Product Development</h3><p>Defining vision, strategy, MVP scope, and roadmap priorities aligned with business goals.</p><div class="service-items"><div class="service-item">Product discovery</div><div class="service-item">Roadmap prioritization</div><div class="service-item">Agile delivery</div></div></div>
+      <div class="service-card reveal reveal-delay-2"><div class="service-num">02</div><div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/><path d="M15.54 8.46a5 5 0 010 7.07M8.46 8.46a5 5 0 000 7.07"/></svg></div><h3>UX/UI Design</h3><p>Designing intuitive digital experiences from research and wireframes to high-fidelity prototypes.</p><div class="service-items"><div class="service-item">User research</div><div class="service-item">Figma prototypes</div><div class="service-item">Design systems</div></div></div>
+      <div class="service-card reveal reveal-delay-3"><div class="service-num">03</div><div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div><h3>Stakeholder Alignment</h3><p>Turning product ambiguity into clear narratives, POCs, and decisions teams can rally behind.</p><div class="service-items"><div class="service-item">Executive storytelling</div><div class="service-item">POC development</div><div class="service-item">Client-facing delivery</div></div></div>
+      <div class="service-card reveal reveal-delay-4"><div class="service-num">04</div><div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><h3>Data-Driven PM</h3><p>Using metrics, tests, and structured learning loops to improve product decisions after launch.</p><div class="service-items"><div class="service-item">KPI definition</div><div class="service-item">A/B testing</div><div class="service-item">Insight reporting</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="container">
+    <div class="section-heading-row reveal">
+      <div><div class="section-eyebrow">Selected Work</div><h2 class="section-title">Case studies with business context, UX thinking, and measurable impact.</h2></div>
+      <a href="https://medium.com/@bholamide" class="work-link-all" data-gtm-event="click_medium">View all case studies ↗</a>
+    </div>
+    <div class="work-grid">
+      <a href="https://hameedbello.webflow.io/nis" class="work-card work-card-featured reveal" data-gtm-event="click_case_study"><div class="work-card-arrow"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></div><div class="work-card-thumb"><div class="work-card-thumb-text">NIS</div><span class="work-emoji" aria-hidden="true">🤖</span></div><div class="work-card-body"><div class="work-tag">AI · Document Processing</div><h3>NIS AI Document Processing</h3><p>Designed an AI-powered document workflow experience for faster processing, clearer review flows, and better operational visibility.</p><div class="work-card-metric">AI solution case study</div></div></a>
+      <a href="https://medium.com/@bholamide/how-i-reduced-errors-by-60-at-amazon-shopfloor-through-ux-thinking-234a5e95df9c" class="work-card reveal reveal-delay-1" data-gtm-event="click_case_study"><div class="work-card-arrow"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></div><div class="work-card-thumb"><div class="work-card-thumb-text">AMZ</div><span class="work-emoji" aria-hidden="true">📦</span></div><div class="work-card-body"><div class="work-tag">Operations · UX Audit</div><h3>Amazon GmbH Shopfloor UX Audit</h3><p>Applied UX thinking to shopfloor workflows and contributed to a measurable reduction in operational errors.</p><div class="work-card-metric">60% error reduction</div></div></a>
+      <a href="https://midobanks-projects.webflow.io/vr-bank" class="work-card reveal reveal-delay-2" data-gtm-event="click_case_study"><div class="work-card-arrow"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></div><div class="work-card-thumb"><div class="work-card-thumb-text">VR</div><span class="work-emoji" aria-hidden="true">🏦</span></div><div class="work-card-body"><div class="work-tag">FinTech · Mobile App</div><h3>VR Bank Mobile App Strategy</h3><p>Explored a product and UX direction to help VR Bank improve mobile relevance for millennial users.</p><div class="work-card-metric">Mobile adoption strategy</div></div></a>
+      <a href="https://midobanksproject.webflow.io/n26-vault" class="work-card reveal" data-gtm-event="click_case_study"><div class="work-card-arrow"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></div><div class="work-card-thumb"><div class="work-card-thumb-text">N26</div><span class="work-emoji" aria-hidden="true">💰</span></div><div class="work-card-body"><div class="work-tag">FinTech · Feature Design</div><h3>N26 Vault Feature</h3><p>Designed a savings-focused feature concept to improve customer clarity, motivation, and money management behavior.</p><div class="work-card-metric">Feature concept</div></div></a>
+      <a href="https://medium.com/@bholamide/prd-for-renteasy-a-proptech-platform-pm-case-study-f624be915cd2" class="work-card reveal reveal-delay-1" data-gtm-event="click_case_study"><div class="work-card-arrow"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></div><div class="work-card-thumb"><div class="work-card-thumb-text">RE</div><span class="work-emoji" aria-hidden="true">🏘️</span></div><div class="work-card-body"><div class="work-tag">PropTech · PRD</div><h3>RentEasy Smart Rental Platform</h3><p>Authored a comprehensive PRD for a smart rental platform designed around Nigerian market realities.</p><div class="work-card-metric">Full PRD & market strategy</div></div></a>
+      <a href="https://medium.com/@bholamide/kindervest-case-study-d51df9b4f365" class="work-card reveal reveal-delay-2" data-gtm-event="click_case_study"><div class="work-card-arrow"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></div><div class="work-card-thumb"><div class="work-card-thumb-text">KV</div><span class="work-emoji" aria-hidden="true">📚</span></div><div class="work-card-body"><div class="work-tag">Finance · Education</div><h3>KinderVest Financial Literacy App</h3><p>Conceptualized a PRD for a children-focused financial literacy app in the German ecosystem.</p><div class="work-card-metric">PRD + case study published</div></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="container">
+    <div class="reveal" style="max-width:760px;"><div class="section-eyebrow">My Process</div><h2 class="section-title">A clean product process from ambiguity to measurable outcomes.</h2></div>
+    <div class="process-grid">
+      <div class="process-step reveal reveal-delay-1"><div class="process-num">01</div><h4>Discover</h4><p>Deep user research, stakeholder interviews, and market analysis to uncover real problems worth solving.</p></div>
+      <div class="process-step reveal reveal-delay-2"><div class="process-num">02</div><h4>Define</h4><p>Align on vision, set measurable goals, and create a prioritized roadmap backed by data and business strategy.</p></div>
+      <div class="process-step reveal reveal-delay-3"><div class="process-num">03</div><h4>Design & Build</h4><p>Prototype rapidly, iterate with feedback loops, and lead cross-functional teams through agile delivery.</p></div>
+      <div class="process-step reveal reveal-delay-4"><div class="process-num">04</div><h4>Measure & Scale</h4><p>Track KPIs, run A/B tests, and continuously optimize — because shipping is just the beginning.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonial">
+  <div class="container">
+    <div class="reveal"><div class="section-eyebrow">Proof</div><h2 class="section-title">Trusted for clarity, delivery, and product thinking.</h2></div>
+    <div class="proof-grid">
+      <div class="proof-stats reveal reveal-delay-1"><div class="proof-stat"><strong>82%</strong><span>Front-end solution adoption at Conxai</span></div><div class="proof-stat"><strong>60%</strong><span>Error reduction at Amazon shopfloor</span></div><div class="proof-stat"><strong>10+</strong><span>Products and product artifacts shipped</span></div><div class="proof-stat"><strong>3+</strong><span>Years of UX and product experience</span></div></div>
+      <div class="testimonial-card reveal reveal-delay-2"><blockquote class="testimonial-quote">Our new website increased our users' confidence in our new product and led to high conversions.</blockquote><div class="testimonial-author"><div class="author-avatar">GP</div><div><div class="author-name">Gavin Pringle</div><div class="author-role">CEO & Founder, JAKAPA</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="container reveal">
+    <div class="section-eyebrow">Let's Work Together</div>
+    <h2 class="section-title">Give your product the PM it needs to scale.</h2>
+    <p>Let’s chat to see if we’re a great fit. I’m open to full-time roles, contracts, and advising early-stage startups.</p>
+    <div class="cta-actions">
+      <a href="https://calendly.com/midobanks/30min" class="cta-btn-primary" data-gtm-event="click_book_call">Book a 30-min Call <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="10" height="9" rx="1"/><path d="M9 2v2M5 2v2M2 6h10"/></svg></a>
+      <a href="https://www.linkedin.com/in/bholamide/" class="cta-btn-ghost" data-gtm-event="click_linkedin">Connect on LinkedIn <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M4 3h5v5"/></svg></a>
+      <a href="https://drive.google.com/file/d/1nJXk9WE9j_W-d_xxYiXaAJzE_zGIE2DK/view" class="cta-btn-ghost" data-gtm-event="click_cv">View CV <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v7M4 6l3 3 3-3"/><path d="M3 11h8"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  <a href="#hero" class="footer-logo">Hameed Bello<span>.</span></a>
+  <div class="footer-copy">© 2026 Hameed Olamide Bello. Designed for product impact.</div>
+  <ul class="footer-links"><li><a href="https://medium.com/@bholamide" data-gtm-event="click_medium">Medium</a></li><li><a href="https://www.linkedin.com/in/bholamide/" data-gtm-event="click_linkedin">LinkedIn</a></li><li><a href="https://calendly.com/midobanks/30min" data-gtm-event="click_book_call">Calendly</a></li></ul>
+</footer>
+
+<script>
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursorRing');
+if (cursor && ring && window.matchMedia('(pointer: fine)').matches) {
+  document.addEventListener('mousemove', e => {
+    cursor.style.left = e.clientX + 'px';
+    cursor.style.top = e.clientY + 'px';
+    ring.style.left = e.clientX + 'px';
+    ring.style.top = e.clientY + 'px';
+  });
+  document.querySelectorAll('a, button').forEach(el => {
+    el.addEventListener('mouseenter', () => { ring.style.width = '58px'; ring.style.height = '58px'; ring.style.opacity = '0.35'; });
+    el.addEventListener('mouseleave', () => { ring.style.width = '38px'; ring.style.height = '38px'; ring.style.opacity = '0.52'; });
+  });
+}
+
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 20);
+}, { passive: true });
+
+const hamburger = document.getElementById('hamburgerBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+function closeMenu() {
+  hamburger.classList.remove('active');
+  hamburger.setAttribute('aria-expanded', 'false');
+  hamburger.setAttribute('aria-label', 'Open menu');
+  mobileMenu.classList.remove('open');
+  mobileMenu.setAttribute('aria-hidden', 'true');
+}
+if (hamburger && mobileMenu) {
+  hamburger.addEventListener('click', () => {
+    const isOpen = hamburger.classList.toggle('active');
+    hamburger.setAttribute('aria-expanded', String(isOpen));
+    hamburger.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    mobileMenu.classList.toggle('open', isOpen);
+    mobileMenu.setAttribute('aria-hidden', String(!isOpen));
+  });
+  mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+}
+
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(el => observer.observe(el));
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', e => {
+    const target = document.querySelector(anchor.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      closeMenu();
+    }
+  });
+});
+</script>
+</body>
+</html>
