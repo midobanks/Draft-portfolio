@@ -2,6 +2,8 @@
 
 ## Project Overview
 
+**GitHub:** https://github.com/midobanks/Draft-portfolio
+
 This is the personal portfolio website for **Hameed Olamide Bello**, a Product Manager and UX/UI Designer based in Germany. The site is a single-file HTML portfolio (`hameed-bello-portfolio.html`) designed to attract clients, recruiters, and early-stage startups. It showcases Hameed's case studies, services, process, and professional background.
 
 **Live reference:** https://hameedbello.webflow.io/  
